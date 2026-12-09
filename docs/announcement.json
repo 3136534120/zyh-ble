@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-10-welcome-01",
+  "enabled": true,
+  "title": "小桥流水 0.0.1 已上线",
+  "body": "这一版换了新的包名和版本号，功能跟之前一致。\n使用中遇到问题，把界面里的日志发给我就行。",
+  "images": [],
+  "link": "",
+  "linkText": "查看详情",
+  "button": "我知道了",
+  "once": true,
+  "minVersionCode": 1,
+  "maxVersionCode": 999999,
+  "platforms": [
+    "android",
+    "pc"
+  ],
+  "minPcVersion": "0.0.1"
+}
